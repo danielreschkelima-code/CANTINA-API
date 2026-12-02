@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <title>Lista de Lanches</title>
+</head>
+<body>
+    <h1>Cardápio da Cantina</h1>
+
+    <form id="formulario">
+        <input type="text" id="nome" placeholder="Nome do lanche" required>
+        <input type="text" id="categoria" placeholder="Categoria" required>
+        <input type="number" id="preco" placeholder="Preço" step="0.01" required>
+        <button type="submit">Adicionar</button>
+    </form>
+
+    <p id="mensagem" style="color: red"></p>
+
+    <ul id="lista"></ul>
+
+    <p id="total"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
